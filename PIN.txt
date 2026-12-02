@@ -1,0 +1,3 @@
+repo=https://github.com/deepset-ai/haystack.git
+sha=8e38c633190ee43b80c136b335f8c9d6c79cc5d6
+version_file=3.5.0-rc0
